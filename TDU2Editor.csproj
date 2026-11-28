@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>TDU2Editor</AssemblyName>
+    <RootNamespace>TDU2Editor</RootNamespace>
+    <AssemblyTitle>TDU2 Editor</AssemblyTitle>
+    <Product>TDU2 Editor</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>
